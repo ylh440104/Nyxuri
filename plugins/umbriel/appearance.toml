@@ -5,7 +5,7 @@ prefer_no_csd = true
 corner_radius = 16
 border_width = 0
 outer_border_width = 0
-drag_opacity = 1.0
+drag_opacity = 0.75
 opaque_fullscreen = true
 
 [appearance.blur]
